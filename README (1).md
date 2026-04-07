@@ -1,7 +1,7 @@
-<h1 align="center">Hey, soy Marcos 👋</h1>
+<h1 align="center"> Marcos Gomes </h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E86C1&center=true&vCenter=true&width=435&lines=Data+Scientist+%F0%9F%A7%AA;BI+Developer+%F0%9F%93%8A;Machine+Learning+Enthusiast+%F0%9F%A4%96;Based+in+Madrid+%F0%9F%87%AA%F0%9F%87%B8" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E86C1&center=true&vCenter=true&width=435&lines=Data+Analyst+%F0%9F%A7%AA;BI+Developer+%F0%9F%93%8A;Machine+Learning+Enthusiast+%F0%9F%A4%96;Based+in+Madrid+%F0%9F%87%AA%F0%9F%87%B8" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -15,7 +15,6 @@
 - 💼 Trabajo en **BI & Analytics** en [Grupo Constant](https://www.grupoconstant.com) (Madrid)
 - 🎓 Formación en **Ciencia de Datos & ML** · 4Geeks Academy
 - 🔍 Apasionado por convertir datos en decisiones
-- 🌱 Aprendiendo continuamente: MLOps, Databricks, modelos en producción
 - 📫 Contacto: [LinkedIn](https://www.linkedin.com/in/marcos-j-gomes/)
 
 ---
