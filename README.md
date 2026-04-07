@@ -1,10 +1,10 @@
 # Marcos Gomes
 
-Data Scientist · Business Intelligence · Madrid
+Data Analyst · Business Intelligence · Madrid
 
 ---
 
-Trabajo en el departamento de BI en **Grupo Constant**, combinando análisis de datos con modelos de machine learning para mejorar la toma de decisiones en ventas. Actualmente ampliando mis competencias en ciencia de datos y ML a través de 4Geeks Academy.
+Trabajo en el departamento de BI en **Grupo Constant**, combinando análisis de datos con modelos de machine learning para mejorar la toma de decisiones en ventas. Actualmente ampliando mis competencias en ciencia de datos y ML.
 
 ---
 
