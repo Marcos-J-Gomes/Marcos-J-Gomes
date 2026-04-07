@@ -31,13 +31,6 @@ Power BI · visualización y reporting
 
 ---
 
-## GitHub Stats
-
-![Stats](https://github-readme-stats.vercel.app/api?username=Marcos-J-Gomes&show_icons=true&hide_border=true&theme=default&hide_title=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Marcos-J-Gomes&layout=compact&hide_border=true&theme=default)
-
----
-
 ## Contacto
 
 [LinkedIn](https://www.linkedin.com/in/marcos-j-gomes/) · [GitHub](https://github.com/Marcos-J-Gomes)
